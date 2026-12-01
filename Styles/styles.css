@@ -1,7 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap");
+
 :root {
     --primary: #0b305e;
     --secondary: #228e9d;
     --tertiary: #eaf2f8;
+    --font-family: sans-serif;
+    --heading-font-family: "Space Grotesk", var(--font-family);
+    --h1-font-size: 35px;
+    --h2-font-size: 25px;
+    --h3-font-size: 21px;
+    --p-font-size: 16px;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font-family);
+    font-weight: 700;
+}
+
+h1 {
+    font-size: var(--h1-font-size);
+}
+
+h2 {
+    font-size: var(--h2-font-size);
+}
+
+h3 {
+    font-size: var(--h3-font-size);
+}
+
+p {
+    font-family: var(--font-family);
+    font-size: var(--p-font-size);
 }
 
 .navbar{
@@ -12,7 +42,7 @@
     color: var(--primary);
 }
 
-.site-logo img{
+.siteLogo img{
     height: 100px;
     width: 100px;
     max-height: none;
@@ -47,72 +77,59 @@
     color: white;
 }
 
-.home-main .notification h1 {
-    font-size: 25px;
-    font-weight: bold;
-}
-
-.home-main .notification h2 {
-    font-size: 18px;
-    font-weight:600;
-}
-
-.home-panel {
+.homePanel {
     width: 80%;
     margin: auto;
     border-radius: 1rem;
     color: var(--primary);
 }
 
-.home-about {
+.homeAbout {
     background-color: var(--tertiary);
     border: 2px solid #0b305e;
     padding: 10px;
 }
 
-.home-events {
+.homeEvents {
     background-color: white;
-    border: 2px solid #cadbe8;
+    border: 2px solid var(--tertiary);
     margin-bottom: 2rem;
     padding: 10px;
 }
 
-.home-panel h2 {
+.homePanel h2 {
     margin-bottom: 0.75rem;
-    font-size: 1.5rem;
-    font-weight: 700;
 }
 
-.home-events h3 {
+.homeEvents h3 {
     margin-bottom: 0.5rem;
-    font-weight: 700;
 }
 
-.home-panel .button {
+.homePanel .button {
     margin-top: 1rem;
     font-weight: 600;
 }
 
-.home-button-primary {
+.buttonPrimary {
     background-color: var(--primary);
     border-color: var(--primary);
     color: white;
 }
 
-.home-button-secondary {
+.homeButtonSecondary {
     background-color: var(--secondary);
     border-color: var(--secondary);
     color: black;
 }
 
-.home-button-primary:hover, .home-button-primary:focus {
+.buttonPrimary:hover, .buttonPrimary:focus {
     text-decoration: underline;
     background-color: var(--tertiary);
     border: 1px solid var(--primary);
     color: var(--secondary);
 }
 
-.home-button-secondary:hover, .home-button-secondary:focus {
+.homeButtonSecondary:hover, .homeButtonSecondary:focus {
     text-decoration: underline;
     background-color: var(--primary);
     border: 1px solid var(--tertiary);
@@ -120,7 +137,7 @@
 }
 
 
-.ImageHolderOne{
+.imageHolderOne{
     margin: 20px 20px 20px 20px;
     display: flex;
     justify-content: center;
@@ -130,22 +147,280 @@
     width: auto;
 }
 
-.ImageHolderOne img {
+.imageHolderOne img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
 }
 
-.EventBody{
+.eventBody{
     display: flex;
     align-items: center;
     gap: 16px;
 }
 
-.EventBody img {
+.eventBody img {
     flex: 0 0 150px;
     height: 150px;
     width: 150px;
     border-radius: 25px;
     object-fit: cover;
+}
+
+.clubPage {
+    background: white;
+    color: var(--primary);
+}
+
+.clubContent {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin-inline: auto;
+    padding: 16px;
+    line-height: 1.35;
+}
+
+.clubContent h1 {
+    margin-bottom: 8px;
+    line-height: 1.2;
+}
+
+.clubContent h2 {
+    margin-bottom: 4px;
+    line-height: 1.2;
+}
+
+.clubPanel {
+    padding: 12px;
+}
+
+.clubIntro {
+    padding: 16px;
+    background: var(--primary);
+    color: white;
+}
+
+.clubMission {
+    background: var(--secondary);
+    color: white;
+}
+
+.clubTracks,
+.eventList,
+.eventCard {
+    display: flex;
+    flex-direction: column;
+}
+
+.clubTracks {
+    gap: 8px;
+}
+
+.clubTrack {
+    border: 1px solid var(--tertiary);
+}
+
+.clubJoin {
+    align-self: center;
+    width: 78%;
+    padding: 10px 16px;
+    border: 0;
+    background: var(--primary);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    min-width: 300px;
+}
+
+.eventList {
+    gap: 16px;
+}
+
+.eventCard {
+    padding: 4px;
+    background: var(--tertiary);
+}
+
+.scalePanel{
+    transition: all 0.5s;
+}
+
+.eventCard a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.scalePanel:hover{
+    transform: scale(1.05);
+}
+
+.eventPhoto {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 2;
+    object-fit: cover;
+}
+
+.eventCardContent {
+    padding: 12px 14px 16px;
+    line-height: 1.5;
+}
+
+.eventLocation {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.eventLocation img {
+    flex: none;
+    width: 14px;
+    height: 14px;
+}
+
+.detailPage {
+    max-width: 560px;
+    gap: 10px;
+}
+
+.applicationPage {
+    padding-top: 48px;
+}
+
+.detailPage .eventLocation {
+    margin-top: 0;
+}
+
+.eventMap {
+    border: 1px dashed var(--primary);
+}
+
+.eventMap img {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    height: auto;
+}
+
+.eventMap p {
+    padding: 16px;
+}
+
+.clubForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.applicationPage .clubForm {
+    gap: 28px;
+    margin-top: 0;
+}
+
+.clubFormPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    background: var(--primary);
+    color: white;
+}
+
+.clubFormPanel label {
+    font-size: var(--h3-font-size);
+    font-weight: 700;
+}
+
+.clubFormPanel input {
+    display: block;
+    width: 100%;
+    min-height: 34px;
+    margin-top: 3px;
+    padding: 4px 8px;
+    border: 1px solid var(--tertiary);
+    background: var(--tertiary);
+    color: var(--primary);
+    font: inherit;
+    font-weight: 400;
+}
+
+.trackOptions {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.trackOptions label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 32px;
+    font-size: var(--h3-font-size);
+}
+
+.trackOptions input {
+    width: 1em;
+    height: 1em;
+    font-size: var(--h3-font-size);
+}
+
+a.clubJoin {
+    display: block;
+    width: 90%;
+    max-width: 480px;
+    text-align: center;
+}
+
+
+@media (min-width: 1024px) {
+    .detailPage {
+        width: 80%;
+        max-width: none;
+        gap: 20px;
+        padding-bottom: 40px;
+    }
+
+    .detailPage .clubFormPanel {
+        padding: 28px;
+    }
+
+    .detailPage .clubFormPanel input {
+        min-height: 40px;
+    }
+
+    .clubTracks, .eventList {
+        flex-direction: row;
+    }
+
+    .clubTrack, .eventCard {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .navbar-item{
+        color: white;
+        font-size: var(--h3-font-size);
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar-menu {
+        flex-grow: 1;
+    }
+
+    .navbar-start {
+        flex: 1;
+        justify-content: space-evenly;
+    }
+
+    .navbar-item:hover{
+        background-color: var(--secondary);
+    }
 }

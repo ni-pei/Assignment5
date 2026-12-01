@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="Styles/styles.css">
+    <title>NASA Engineer Keynote | Space Observatory Club</title>
+</head>
+
+<body class="clubPage">
+  <nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item siteLogo" href="index.html">
+        <img src="Images/space-svgrepo-com.svg" alt="Space Observatory Club home">
+      </a>
+      <button class="navbar-burger" type="button"
+        aria-label="menu" aria-expanded="false"
+        aria-controls="navMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="navbar-menu" id="navMenu">
+      <div class="navbar-start">
+        <a class="navbar-item" href="index.html">Home</a>
+        <a class="navbar-item" href="about.html">About Us</a>
+        <a class="navbar-item" href="events.html">Events</a>
+      </div>
+    </div>
+  </nav>
+  <main class="clubContent detailPage">
+    <div class="eventCard eventDetailCard">
+      <img class="eventPhoto" src="Images/nasaengineer.jpg" alt="Engineers working on equipment in a cleanroom">
+      <div class="eventCardContent">
+        <h1>NASA Engineer Keynote</h1>
+        <p>NASA Engineer Mark will talk about his experience working on the James Webb Space Telescope. A small networking party with food will follow.</p>
+      </div>
+    </div>
+    <p class="eventLocation">Location: Random conference room 11/30/26 at 5pm</p>
+    <div class="eventMap">
+      <img src="Images/map1.png" alt="NASA Engineer Keynote location map">
+    </div>
+    <form class="clubForm" action="/" method="post" onsubmit="return false;">
+      <div class="clubFormPanel">
+        <h2>RSVP details</h2>
+        <label for="firstName">First name</label>
+        <input type="text" id="firstName" name="firstName" required>
+        <label for="lastName">Last name</label>
+        <input type="text" id="lastName" name="lastName" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <button class="clubJoin buttonPrimary" type="submit">RSVP</button>
+    </form>
+  </main>
+  <script src="navbar.js"></script>
+</body>
+</html>

@@ -8,10 +8,10 @@
     <title>Events | Space Observatory Club</title>
 </head>
 
-<body>
+<body class="clubPage">
   <nav class="navbar" role="navigation" aria-label="main navigation">
     <div class="navbar-brand">
-      <a class="navbar-item site-logo" href="index.html">
+      <a class="navbar-item siteLogo" href="index.html">
         <img src="Images/space-svgrepo-com.svg" alt="Space Observatory Club home">
       </a>
       <button class="navbar-burger" type="button"
@@ -31,9 +31,32 @@
       </div>
     </div>
   </nav>
-  <main class="main">
-    <div class="container">
-      <h1 class="title">Events</h1>
+  <main class="clubContent">
+    <header class="eventsIntro">
+      <h1>Events</h1>
+      <p>Explore space with the club.</p>
+    </header>
+    <div class="eventList">
+      <div class="eventCard scalePanel">
+        <a href="event-details1.html"> 
+          <img class="eventPhoto" src="Images/stargazing.png" alt="Stars over a mountain horizon">
+          <div class="eventCardContent">
+            <h2>Star gazing night</h2>
+            <p>Join us for an evening of stargazing and celestial observation. Tonight is forecasted to have a clear shot of the Gemini, Auriga, and Leo constellations. Come hang out, food will be provided!</p>
+            <p class="eventLocation">Random State Park</p>
+          </div>
+        </a>
+      </div>
+      <div class="eventCard scalePanel">
+        <a href="event-details2.html">
+          <img class="eventPhoto" src="Images/nasaengineer.jpg" alt="Engineers working on equipment in a cleanroom">
+          <div class="eventCardContent">
+            <h2>NASA Engineer Keynote</h2>
+            <p>NASA Engineer Mark will be coming over and talking about his experience working on the James Webb Telescope. Mark will give his advice and a small networking party will be available after. Food will also be provided!</p>
+            <p class="eventLocation"> Random conference room 11/30/26 at 5pm</p>
+          </div>
+        </a>
+      </div>
     </div>
   </main>
   <script src="navbar.js"></script>
